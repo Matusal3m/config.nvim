@@ -10,4 +10,5 @@ require("pckr").add {
     require("plugins.mason"),
     require("plugins.blink"),
     require("plugins.formatter"),
+    require("plugins.nvim-java"),
 }

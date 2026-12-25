@@ -6,15 +6,23 @@ return {
 
             filetype = {
                 javascript = {
-                    require("formatter.filetypes.javascript").prettierd
+                    require("formatter.filetypes.javascript").prettier
+                },
+
+                javascriptreact = {
+                    require("formatter.filetypes.javascript").prettier
                 },
 
                 typescript = {
-                    require("formatter.filetypes.typescript").prettierd
+                    require("formatter.filetypes.typescript").prettier
+                },
+
+                typescriptreact = {
+                    require("formatter.filetypes.typescript").prettier
                 },
 
                 json = {
-                    require("formatter.filetypes.json").prettierd
+                    require("formatter.filetypes.json").prettier
                 },
 
 
